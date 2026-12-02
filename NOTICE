@@ -1,0 +1,6 @@
+kill-ai-slop
+Based on kill-ai-slop by yetone (https://github.com/yetone/kill-ai-slop),
+licensed under the Apache License, Version 2.0. See LICENSE.
+
+Modifications: repackaged so the repository root is the skill directory
+(clone straight into a Claude Code skills folder); README install steps updated.
